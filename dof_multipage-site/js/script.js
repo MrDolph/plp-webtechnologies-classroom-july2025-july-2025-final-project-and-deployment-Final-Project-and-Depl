@@ -67,11 +67,11 @@ document.addEventListener('DOMContentLoaded', () => {
   if (teamGallery) {
     // List of image filenames (update these with your actual image names)
     const teamImages = [
-      'team1.jpg',
-      'team2.jpg',
-      'team3.jpg',
-      'team4.jpg',
-      'team5.jpg'
+      '1.webp',
+      '2.webp',
+      '3.avif',
+      '4.avif',
+      '5.avif',
     ];
 
     teamImages.forEach((imgName) => {

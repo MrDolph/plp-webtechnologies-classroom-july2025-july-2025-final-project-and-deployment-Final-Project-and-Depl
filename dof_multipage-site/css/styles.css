@@ -221,6 +221,10 @@ img {
   align-items: center;
 }
 
+.header-inner{
+  padding: 0 1rem;
+}
+
 .hero-text h1 {
   font-size: 2rem;
   margin-bottom: 0.5rem;

@@ -85,4 +85,50 @@ document.addEventListener('DOMContentLoaded', () => {
       teamGallery.appendChild(card);
     });
   }
+
+  // Hero image animation switcher
+  const heroImages = document.querySelectorAll('.hero-image img');
+  let currentHero = 0;
+
+  function changeHeroImage() {
+    heroImages[currentHero].classList.remove('active');
+    heroImages[currentHero].classList.add('inactive');
+
+    currentHero = (currentHero + 1) % heroImages.length;
+
+    heroImages[currentHero].classList.remove('inactive');
+    heroImages[currentHero].classList.add('active');
+  }
+
+  setInterval(changeHeroImage, 5000); // Change every 5 seconds
+
+  // Scroll-triggered reveal effect
+  const revealHero = document.querySelector('.hero-image');
+  window.addEventListener('scroll', () => {
+    const heroPos = revealHero.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight;
+    if (heroPos < windowHeight - 100) {
+      revealHero.classList.add('reveal-hero', 'visible');
+    }
+  });
+
+  // Accordion Logic
+  const accordionItems = document.querySelectorAll('.accordion-item');
+
+  accordionItems.forEach(item => {
+    const header = item.querySelector('.accordion-header');
+
+    header.addEventListener('click', () => {
+      const openItem = document.querySelector('.accordion-item.active');
+
+      // Close any open accordion
+      if (openItem && openItem !== item) {
+        openItem.classList.remove('active');
+      }
+
+      // Toggle current item
+      item.classList.toggle('active');
+    });
+  });
+
 });

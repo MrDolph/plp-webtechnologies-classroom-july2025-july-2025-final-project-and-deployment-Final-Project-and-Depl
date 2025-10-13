@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const mainNav = document.getElementById('main-nav');
   if(navToggle && mainNav) {
     navToggle.addEventListener('click', () => {
+      navToggle.classList.toggle('active');
       mainNav.classList.toggle('open');
       navToggle.setAttribute('aria-expanded', mainNav.classList.contains('open'));
     });

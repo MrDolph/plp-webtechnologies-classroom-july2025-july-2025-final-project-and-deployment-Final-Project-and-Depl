@@ -62,4 +62,27 @@ document.addEventListener('DOMContentLoaded', () => {
     status.textContent = text;
     status.style.color = isError ? '#dc2626' : '#059669';
   }
+  // Dynamic Team Gallery (loads all images in /images with team- prefix)
+  const teamGallery = document.getElementById('teamGallery');
+  if (teamGallery) {
+    // List of image filenames (update these with your actual image names)
+    const teamImages = [
+      'team1.jpg',
+      'team2.jpg',
+      'team3.jpg',
+      'team4.jpg',
+      'team5.jpg'
+    ];
+
+    teamImages.forEach((imgName) => {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML = `
+        <img src="images/${imgName}" alt="${imgName.split('.')[0]}" loading="lazy">
+        <h3>${imgName.split('.')[0].replace(/[-_]/g, ' ')}</h3>
+        <p>Team Member</p>
+      `;
+      teamGallery.appendChild(card);
+    });
+  }
 });

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — MySite</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">MySite</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="reveal">
+      <h1>Services</h1>
+      <p>We offer front-end development, responsive design, and deployment support.</p>
+    </section>
+
+    <section class="grid services-grid">
+      <article class="card reveal">
+        <h3>Website Design</h3>
+        <p>Adaptive, accessible UI design.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Web Development</h3>
+        <p>Clean HTML/CSS/JS and build-ready code.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Deployment</h3>
+        <p>Netlify, Vercel, GitHub Pages setup.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-3"></span> MySite</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

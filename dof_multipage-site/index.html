@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Multi-Page Site — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">MySite</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Beautiful, responsive websites — built with care</h1>
+          <p>Multi-page template with responsive layout, accessible navigation, and simple interactions.</p>
+          <a class="btn" href="services.html">Explore Services</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="images/hero.jpg" alt="Illustration of website design">
+        </div>
+      </div>
+    </section>
+
+    <section class="features container" id="features">
+      <h2>What we do</h2>
+      <div class="grid features-grid">
+        <article class="card reveal">
+          <h3>Responsive Design</h3>
+          <p>Layouts that adapt to any device using Flexbox & CSS Grid.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Performance</h3>
+          <p>Minimal, semantic markup optimized for fast load times.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Deployable</h3>
+          <p>Ready to push to GitHub Pages, Netlify, or Vercel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta container reveal">
+      <h2>Start your project</h2>
+      <p>Use this template to present your portfolio, business, or personal site.</p>
+      <a class="btn-outline" href="contact.html">Get in touch</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> MySite — Built by You</p>
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

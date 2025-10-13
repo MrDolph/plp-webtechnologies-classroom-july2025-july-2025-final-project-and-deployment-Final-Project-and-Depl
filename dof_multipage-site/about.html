@@ -3,14 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>About — MySite</title>
+  <title>About — DofPages</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- header copied from index -->
   <header class="site-header">
     <div class="container header-inner">
-       <a href="index.html" class="logo">Dof<span style="color: Red; font-size: h1; font-weight: bolder;">PAGES</span></a>
+      <a href="index.html" class="logo">Dof<span style="color: red; font-weight: bolder;">PAGES</span></a>
       <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
         <span class="hamburger"></span>
       </button>
@@ -29,10 +28,47 @@
   <main class="container">
     <section class="reveal">
       <h1>About Us</h1>
-      <p>Short mission statement, values, background and team intro. Keep it concise and scannable.</p>
+      <p><strong>DOFPages</strong> is a creative digital hub that builds modern, responsive web experiences for educators, creators, and small businesses. We combine thoughtful design with reliable engineering to turn ideas into impact.</p>
     </section>
 
-    <section class="team grid reveal">
+    <!-- Accordion Section -->
+    <section class="accordion reveal">
+      <div class="accordion-item">
+        <div class="accordion-header">Mission <span>+</span></div>
+        <div class="accordion-content">
+          <p>To empower creators and institutions with simple, powerful web solutions that scale — making great digital experiences accessible to everyone.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">Values <span>+</span></div>
+        <div class="accordion-content">
+          <ul>
+            <li><strong>Innovation:</strong> We use modern tools and practical creativity to solve real problems.</li>
+            <li><strong>Integrity:</strong> Transparent process, clear communication, dependable delivery.</li>
+            <li><strong>Excellence:</strong> Attention to detail and performance-first development.</li>
+            <li><strong>Collaboration:</strong> Partnerships that amplify results — with clients and within our team.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">Background <span>+</span></div>
+        <div class="accordion-content">
+          <p>Founded by developers and educators, DOFPages grew from classroom-tested tools and real-world projects like A-Factor EdTech and AgriWay. We bring product thinking to websites, from landing pages to integrated learning platforms.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">Team <span>+</span></div>
+        <div class="accordion-content">
+          <p>A small, multidisciplinary team of designers, front-end and back-end engineers, and education specialists — focused on building usable, maintainable, and beautiful digital products.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team reveal">
       <article class="card">
         <img src="images/team1.webp" alt="Team member photo">
         <h3>Jane Doe</h3>
@@ -48,7 +84,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year-2"></span> Dof<span style="color: Red; font-size: h1; font-weight: bolder;">PAGES</span></p>
+      <p>© <span id="year-2"></span> Dof<span style="color: red; font-weight: bolder;">PAGES</span></p>
     </div>
   </footer>
 

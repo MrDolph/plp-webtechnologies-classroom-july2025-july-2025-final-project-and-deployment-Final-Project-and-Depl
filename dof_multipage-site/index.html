@@ -3,14 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>My Multi-Page Site — Home</title>
+  <title>DofPAGES — Web, EdTech & Product Development Studio</title>
+  <meta name="description" content="DofPAGES designs and builds responsive websites, backend systems, and educational technology products for schools, creators, and small businesses." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="DofPAGES — Web, EdTech & Product Development Studio" />
+  <meta property="og:description" content="Responsive websites, backend systems, and educational technology products for schools, creators, and small businesses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dofpages.netlify.app/" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo">Dof<span style="color: Red; font-size: h1; font-weight: bolder;">PAGES</span></a>
-      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <a href="index.html" class="logo"><span class="logo-mark">D</span>DofPAGES</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span class="hamburger"></span>
       </button>
       <nav id="main-nav" class="main-nav" aria-label="Main navigation">
@@ -25,59 +37,84 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero" id="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <h1>Beautiful, responsive websites — built with care</h1>
-          <p>Multi-page template with responsive layout, accessible navigation, and simple interactions.</p>
-          <a class="btn" href="services.html">Explore Services</a>
+          <span class="kicker">Web · EdTech · Automation</span>
+          <h1>Digital products built by people who've taught the classes they're for</h1>
+          <p>DofPAGES designs and ships responsive websites, backend systems, and learning platforms — with the practical eye of a team that has stood in front of a classroom, not just a whiteboard.</p>
+          <a class="btn" href="services.html">Explore services</a>
         </div>
         <div class="hero-image" aria-hidden="true">
-          <img src="images/hero.jpg" alt="Website Design" class="active">
-          <img src="images/hero2.jpg" alt="Creative Design" class="inactive">
+          <img src="images/hero.jpg" alt="" class="active">
+          <img src="images/hero2.jpg" alt="" class="inactive">
         </div>
-
       </div>
     </section>
 
     <section class="features container" id="features">
-      <h2>What we do</h2>
+      <div class="section-head reveal">
+        <div>
+          <span class="kicker">What we do</span>
+          <h2>Three things we obsess over</h2>
+        </div>
+        <p class="section-lede">Every project runs through the same filter: does this hold up on a slow connection, on a small screen, three years from now?</p>
+      </div>
       <div class="grid features-grid">
         <article class="card reveal">
-          <h3>Responsive Design</h3>
-          <p>Layouts that adapt to any device using Flexbox & CSS Grid.</p>
+          <h3>Responsive design</h3>
+          <p>Layouts built with Flexbox and CSS Grid that hold their shape from a 6" phone to a classroom projector.</p>
         </article>
         <article class="card reveal">
           <h3>Performance</h3>
-          <p>Minimal, semantic markup optimized for fast load times.</p>
+          <p>Minimal, semantic markup and optimized assets, so pages load fast on the networks your users actually have.</p>
         </article>
         <article class="card reveal">
-          <h3>Deployable</h3>
-          <p>Ready to push to GitHub Pages, Netlify, or Vercel.</p>
+          <h3>Built to ship</h3>
+          <p>Every site leaves our hands deploy-ready — Netlify, Vercel, or your own infrastructure.</p>
         </article>
       </div>
     </section>
 
-    <section class="cta container reveal">
-      <h2>Start your project</h2>
-      <p>Use this template to present your portfolio, business, or personal site.</p>
-      <a class="btn-outline" href="contact.html">Get in touch</a>
+    <section class="cta">
+      <div class="container reveal">
+        <h2>Have a project worth building well?</h2>
+        <p>Tell us what you're trying to make — a portfolio, a school portal, a business site — and we'll tell you honestly how to get there.</p>
+        <a class="btn-outline" href="contact.html">Get in touch</a>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Dof<span style="color: Red; font-size: h1; font-weight: bolder;">PAGES</span> — Built by MrDOFNG</p>
-      <nav aria-label="Footer navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="team.html">Team</a></li>
-        </ul>
-      </nav>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-mark">D</span>DofPAGES</a>
+          <p>A small studio building websites, backend systems, and educational technology for schools, creators, and small businesses.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Sitemap</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:afactoracademy@gmail.com">afactoracademy@gmail.com</a></li>
+            <li><a href="tel:+2348137872189">+234 813 787 2189</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span class="year"></span> Dof<span class="brand-accent">PAGES</span> — built by MrDOFNG</p>
+        <p>Based in Nigeria, working worldwide</p>
+      </div>
     </div>
   </footer>
 

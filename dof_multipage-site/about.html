@@ -3,14 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>About — DofPages</title>
+  <title>About — DofPAGES</title>
+  <meta name="description" content="DofPAGES is a small studio combining product design and engineering with classroom experience, behind projects like A-Factor EdTech and AgriWay." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="About — DofPAGES" />
+  <meta property="og:description" content="A small studio combining product design and engineering with classroom experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dofpages.netlify.app/about.html" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo">Dof<span style="color: red; font-weight: bolder;">PAGES</span></a>
-      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <a href="index.html" class="logo"><span class="logo-mark">D</span>DofPAGES</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span class="hamburger"></span>
       </button>
       <nav id="main-nav" class="main-nav" aria-label="Main navigation">
@@ -25,66 +37,89 @@
     </div>
   </header>
 
-  <main class="container">
-    <section class="reveal">
-      <h1>About Us</h1>
-      <p><strong>DOFPages</strong> is a creative digital hub that builds modern, responsive web experiences for educators, creators, and small businesses. We combine thoughtful design with reliable engineering to turn ideas into impact.</p>
-    </section>
-
-    <!-- Accordion Section -->
-    <section class="accordion reveal">
-      <div class="accordion-item">
-        <div class="accordion-header">Mission <span>+</span></div>
-        <div class="accordion-content">
-          <p>To empower creators and institutions with simple, powerful web solutions that scale — making great digital experiences accessible to everyone.</p>
-        </div>
-      </div>
-
-      <div class="accordion-item">
-        <div class="accordion-header">Values <span>+</span></div>
-        <div class="accordion-content">
-          <ul>
-            <li><strong>Innovation:</strong> We use modern tools and practical creativity to solve real problems.</li>
-            <li><strong>Integrity:</strong> Transparent process, clear communication, dependable delivery.</li>
-            <li><strong>Excellence:</strong> Attention to detail and performance-first development.</li>
-            <li><strong>Collaboration:</strong> Partnerships that amplify results — with clients and within our team.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="accordion-item">
-        <div class="accordion-header">Background <span>+</span></div>
-        <div class="accordion-content">
-          <p>Founded by developers and educators, DOFPages grew from classroom-tested tools and real-world projects like A-Factor EdTech and AgriWay. We bring product thinking to websites, from landing pages to integrated learning platforms.</p>
-        </div>
-      </div>
-
-      <div class="accordion-item">
-        <div class="accordion-header">Team <span>+</span></div>
-        <div class="accordion-content">
-          <p>A small, multidisciplinary team of designers, front-end and back-end engineers, and education specialists — focused on building usable, maintainable, and beautiful digital products.</p>
-        </div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="kicker">About</span>
+        <h1>Product thinking, applied to ordinary websites</h1>
+        <p><strong>DOFPages</strong> builds modern, responsive web experiences for educators, creators, and small businesses — combining thoughtful design with reliable engineering to turn ideas into working software.</p>
       </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="team reveal">
-      <article class="card">
-        <img src="images/team1.webp" alt="Team member photo">
-        <h3>Jane Doe</h3>
-        <p>Lead Designer</p>
-      </article>
-      <article class="card">
-        <img src="images/team2.webp" alt="Team member photo">
-        <h3>Our Foreign Team</h3>
-        <p>Frontend & Backend Developers</p>
-      </article>
+    <section class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="kicker">How we operate</span>
+          <h2>Mission, values, and where we came from</h2>
+        </div>
+      </div>
+
+      <div class="accordion reveal">
+        <div class="accordion-item">
+          <button class="accordion-header">Mission <span class="arrow">▼</span></button>
+          <div class="accordion-content">
+            <p>To give creators and institutions simple, powerful web solutions that scale — making great digital experiences accessible to everyone, not just organizations with an in-house engineering team.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">Values <span class="arrow">▼</span></button>
+          <div class="accordion-content">
+            <ul>
+              <li><strong>Innovation:</strong> modern tools and practical creativity applied to real problems, not novelty for its own sake.</li>
+              <li><strong>Integrity:</strong> transparent process, clear communication, dependable delivery.</li>
+              <li><strong>Excellence:</strong> attention to detail and performance-first development.</li>
+              <li><strong>Collaboration:</strong> partnerships that amplify results — with clients and within our team.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">Background <span class="arrow">▼</span></button>
+          <div class="accordion-content">
+            <p>Founded by developers and educators, DofPAGES grew out of classroom-tested tools and real-world projects like A-Factor EdTech and AgriWay. We bring product thinking to websites — from landing pages to integrated learning platforms.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">Team <span class="arrow">▼</span></button>
+          <div class="accordion-content">
+            <p>A small, multidisciplinary group of designers, front-end and back-end engineers, and education specialists, focused on building usable, maintainable, and good-looking digital products. Meet the team on the <a href="team.html">team page</a>.</p>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year-2"></span> Dof<span style="color: red; font-weight: bolder;">PAGES</span></p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-mark">D</span>DofPAGES</a>
+          <p>A small studio building websites, backend systems, and educational technology for schools, creators, and small businesses.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Sitemap</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:afactoracademy@gmail.com">afactoracademy@gmail.com</a></li>
+            <li><a href="tel:+2348137872189">+234 813 787 2189</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span class="year"></span> Dof<span class="brand-accent">PAGES</span> — built by MrDOFNG</p>
+        <p>Based in Nigeria, working worldwide</p>
+      </div>
     </div>
   </footer>
 

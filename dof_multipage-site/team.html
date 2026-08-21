@@ -3,15 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Team — MySite</title>
+  <title>Team — DofPAGES</title>
+  <meta name="description" content="Meet the small, multidisciplinary team behind DofPAGES — design, engineering, and education specialists." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="Team — DofPAGES" />
+  <meta property="og:description" content="Meet the small, multidisciplinary team behind DofPAGES." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dofpages.netlify.app/team.html" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Header -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo">Dof<span style="color: Red; font-size: h1; font-weight: bolder;">PAGES</span></a>
-      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <a href="index.html" class="logo"><span class="logo-mark">D</span>DofPAGES</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span class="hamburger"></span>
       </button>
       <nav id="main-nav" class="main-nav" aria-label="Main navigation">
@@ -26,23 +37,67 @@
     </div>
   </header>
 
-  <!-- Main content -->
-  <main class="container">
-    <section class="reveal">
-      <h1>Our Team</h1>
-      <p>Meet the talented people who make everything possible.</p>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="kicker">Team</span>
+        <h1>The people behind DofPAGES</h1>
+        <p>A small, multidisciplinary group of designers, engineers, and education specialists — deliberately kept small enough that every project gets direct attention.</p>
+      </div>
     </section>
 
-    <section id="teamGallery" class="grid team-grid reveal">
-      <!-- Images will be inserted here by JS -->
-      <noscript>Please enable JavaScript to view the team gallery.</noscript>
+    <section class="container">
+      <div class="grid team-grid reveal">
+        <article class="card">
+          <img src="images/team1.webp" alt="Portrait of Jane Doe" loading="lazy">
+          <h3>Jane Doe</h3>
+          <p class="role">Lead Designer</p>
+          <p>Leads visual direction and interface design across every DofPAGES project, from first wireframe to shipped product.</p>
+        </article>
+        <article class="card">
+          <img src="images/team2.webp" alt="The DofPAGES frontend and backend engineering team" loading="lazy">
+          <h3>Engineering Team</h3>
+          <p class="role">Frontend & Backend Developers</p>
+          <p>A distributed group of developers handling everything from responsive front-ends to the APIs and databases behind them.</p>
+        </article>
+      </div>
+
+      <div class="team-cta reveal">
+        <p>DofPAGES is intentionally small right now. If you're a designer, developer, or educator who wants to work this way, we'd like to hear from you.</p>
+        <a class="btn" href="contact.html">Get in touch</a>
+      </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year-5"></span> Dof<span style="color: Red; font-size: h1; font-weight: bolder;">PAGES</span></p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-mark">D</span>DofPAGES</a>
+          <p>A small studio building websites, backend systems, and educational technology for schools, creators, and small businesses.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Sitemap</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:afactoracademy@gmail.com">afactoracademy@gmail.com</a></li>
+            <li><a href="tel:+2348137872189">+234 813 787 2189</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span class="year"></span> Dof<span class="brand-accent">PAGES</span> — built by MrDOFNG</p>
+        <p>Based in Nigeria, working worldwide</p>
+      </div>
     </div>
   </footer>
 
